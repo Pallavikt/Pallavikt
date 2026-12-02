@@ -40,7 +40,8 @@ I'm Pallavi K T, Currently at X-workz, where I’m learning Java and Spring Boot
 ## 📊 GitHub Statistics
 
 <!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=Pallavikt&show_icons=true&theme=dark&hide_border=true" alt="Pallavi's GitHub Stats" />
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Pallavikt&show_icons=true)
+
 <br/>
 <!-- Most Used Languages -->
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pallavikt&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" />
