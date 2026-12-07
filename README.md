@@ -38,13 +38,16 @@ I'm Pallavi K T, Currently at X-workz, where I’m learning Java and Spring Boot
 
 
 
+
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Pallavikt&show_icons=true)
 
 <br/>
 
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Pallavikt&layout=compact&theme=dark&hide_border=true&langs_count=6)
+### 💻 Most Used Languages
+
+![Pallavi's Languages](./languages.svg)
 
 
 <div align="center">
