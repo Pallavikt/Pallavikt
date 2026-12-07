@@ -25,31 +25,56 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
-      - name: Clone all Java repositories
+      - name: Discover all public repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p sources
 
-          git clone --bare \
-            https://github.com/Pallavikt/core-java.git \
-            sources/core-java.git
+          gh api --paginate \
+            "users/Pallavikt/repos?per_page=100&type=public" \
+            --jq '.[].clone_url' > repo_urls.txt
 
-          git clone --bare \
-            https://github.com/Pallavikt/servlet.git \
-            sources/servlet.git
+          echo "Discovered repositories:"
+          cat repo_urls.txt
 
-          git clone --bare \
-            https://github.com/Pallavikt/jdbc.git \
-            sources/jdbc.git
+      - name: Clone all public repositories and branches
+        run: |
+          mapfile -t URLS < repo_urls.txt
+
+          REPOS=()
+
+          for URL in "${URLS[@]}"; do
+            NAME=$(basename "$URL" .git)
+
+            # Do not scan the profile repository itself
+            if [ "$NAME" = "Pallavikt" ]; then
+              continue
+            fi
+
+            echo "Cloning $NAME..."
+
+            git clone --bare "$URL" "sources/$NAME.git"
+
+            REPOS+=("sources/$NAME.git")
+          done
+
+          if [ ${#REPOS[@]} -eq 0 ]; then
+            echo "No repositories found."
+            exit 1
+          fi
+
+          printf '%s\n' "${REPOS[@]}" > repo_paths.txt
 
       - name: Generate language statistics
         run: |
+          mapfile -t REPOS < repo_paths.txt
+
           python scripts/generate_languages.py \
-            sources/core-java.git \
-            sources/servlet.git \
-            sources/jdbc.git \
+            "${REPOS[@]}" \
             --output languages.svg
 
-      - name: Commit updated language card
+      - name: Commit updated statistics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email \
@@ -61,5 +86,5 @@ jobs:
             git commit -m "Update GitHub language statistics"
             git push
           else
-            echo "No language statistics changes."
+            echo "Statistics are already up to date."
           fi
