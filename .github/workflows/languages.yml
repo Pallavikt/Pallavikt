@@ -1,0 +1,65 @@
+
+name: Update Language Statistics
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "0 0 * * *"
+
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/generate_languages.py
+      - .github/workflows/languages.yml
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Clone all Java repositories
+        run: |
+          mkdir -p sources
+
+          git clone --bare \
+            https://github.com/Pallavikt/core-java.git \
+            sources/core-java.git
+
+          git clone --bare \
+            https://github.com/Pallavikt/servlet.git \
+            sources/servlet.git
+
+          git clone --bare \
+            https://github.com/Pallavikt/jdbc.git \
+            sources/jdbc.git
+
+      - name: Generate language statistics
+        run: |
+          python scripts/generate_languages.py \
+            sources/core-java.git \
+            sources/servlet.git \
+            sources/jdbc.git \
+            --output languages.svg
+
+      - name: Commit updated language card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add languages.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub language statistics"
+            git push
+          else
+            echo "No language statistics changes."
+          fi
