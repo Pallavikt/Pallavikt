@@ -4,26 +4,26 @@
 <text x="35" y="45" fill="#f0f6fc" font-size="23" font-weight="bold" font-family="Arial">Most Used Languages</text>
 <text x="35" y="72" fill="#8b949e" font-size="13" font-family="Arial">All branches • core-java, servlet and jdbc</text>
 <rect x="35" y="105" width="780" height="22" rx="8" fill="#30363d"/>
-<rect x="35.00" y="105" width="467.59" height="22" fill="#b07219"/>
-<rect x="502.59" y="105" width="152.92" height="22" fill="#3572A5"/>
-<rect x="655.51" y="105" width="98.50" height="22" fill="#563d7c"/>
-<rect x="754.01" y="105" width="34.00" height="22" fill="#e34c26"/>
-<rect x="788.01" y="105" width="13.70" height="22" fill="#e38c00"/>
-<rect x="801.70" y="105" width="10.80" height="22" fill="#0060ac"/>
-<rect x="812.50" y="105" width="2.28" height="22" fill="#cb171e"/>
+<rect x="35.00" y="105" width="474.83" height="22" fill="#b07219"/>
+<rect x="509.83" y="105" width="149.38" height="22" fill="#3572A5"/>
+<rect x="659.20" y="105" width="96.22" height="22" fill="#563d7c"/>
+<rect x="755.42" y="105" width="33.21" height="22" fill="#e34c26"/>
+<rect x="788.63" y="105" width="13.38" height="22" fill="#e38c00"/>
+<rect x="802.01" y="105" width="10.55" height="22" fill="#0060ac"/>
+<rect x="812.56" y="105" width="2.22" height="22" fill="#cb171e"/>
 <text x="35" y="158" fill="#c9d1d9" font-size="13" font-family="Arial">Language distribution</text>
 <circle cx="40" cy="186" r="5" fill="#b07219"/>
-<text x="54" y="190" fill="#c9d1d9" font-size="14" font-family="Arial">Java 59.95%</text>
+<text x="54" y="190" fill="#c9d1d9" font-size="14" font-family="Arial">Java 60.88%</text>
 <circle cx="430" cy="186" r="5" fill="#3572A5"/>
-<text x="444" y="190" fill="#c9d1d9" font-size="14" font-family="Arial">Python 19.60%</text>
+<text x="444" y="190" fill="#c9d1d9" font-size="14" font-family="Arial">Python 19.15%</text>
 <circle cx="40" cy="211" r="5" fill="#563d7c"/>
-<text x="54" y="215" fill="#c9d1d9" font-size="14" font-family="Arial">CSS 12.63%</text>
+<text x="54" y="215" fill="#c9d1d9" font-size="14" font-family="Arial">CSS 12.34%</text>
 <circle cx="430" cy="211" r="5" fill="#e34c26"/>
-<text x="444" y="215" fill="#c9d1d9" font-size="14" font-family="Arial">HTML 4.36%</text>
+<text x="444" y="215" fill="#c9d1d9" font-size="14" font-family="Arial">HTML 4.26%</text>
 <circle cx="40" cy="236" r="5" fill="#e38c00"/>
-<text x="54" y="240" fill="#c9d1d9" font-size="14" font-family="Arial">SQL 1.76%</text>
+<text x="54" y="240" fill="#c9d1d9" font-size="14" font-family="Arial">SQL 1.72%</text>
 <circle cx="430" cy="236" r="5" fill="#0060ac"/>
-<text x="444" y="240" fill="#c9d1d9" font-size="14" font-family="Arial">XML 1.38%</text>
+<text x="444" y="240" fill="#c9d1d9" font-size="14" font-family="Arial">XML 1.35%</text>
 <circle cx="40" cy="261" r="5" fill="#cb171e"/>
 <text x="54" y="265" fill="#c9d1d9" font-size="14" font-family="Arial">YAML 0.29%</text>
 <circle cx="430" cy="261" r="5" fill="#292929"/>
