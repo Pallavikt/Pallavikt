@@ -1,12 +1,12 @@
 ## Hi, I'm Pallavi K T 👋
 
-I'm Pallavi K T, Currently at X-workz, where I’m learning Java and Spring Boot and improving my programming skills. I enjoy building projects, exploring new technologies, and understanding how applications work in real-world scenarios. I’m looking forward to gaining more hands-on experience and growing as a software developer.
+I'm Pallavi K T, Currently at X-workz, where I’m learning Java Fullstack and improving my programming skills. I enjoy building projects, exploring new technologies, and understanding how applications work in real-world scenarios. I’m looking forward to gaining more hands-on experience and growing as a software developer.
 
 ## 🌱 What I'm working on
 
 - Learning Core Java and Object-Oriented Programming
 - Practicing Java and improving my problem-solving skills
-- Learning Spring Boot and backend development
+- Learning Servlets, JDBC and backend development
 - Working on projects to apply what I learn
 - Improving my coding skills through regular practice
 
