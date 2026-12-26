@@ -19,7 +19,7 @@ I'm Pallavi K T, Currently at X-workz, where I’m learning Java Fullstack and i
 ## 🛠️ Tech Stack
 
 - **Languages:** Java, Python, SQL
-- **Backend:** Spring Boot (Learning)
+- **Backend:** JDBC, Servlets and Hibernate (Learning)
 - **Database:** MySQL
 - **Tools:** Git, GitHub, VS Code, IntelliJ IDEA
 - **Interests:** Software Development
